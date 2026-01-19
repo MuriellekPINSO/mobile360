@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.lcov
+
+# Production
+build/
+dist/
+.out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# React Native
+android/
+ios/
+node_modules/
+*.hprof
+*.keystore
+
+# Gradle
+.gradle/
+local.properties
+*.iml
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+build/
+*.ipa
+
+# Metro
+.metro-health-check*
+
+# Watchman
+.watchmanconfig
+
+# Yarn
+yarn-error.log
+
+# Generated files
+coverage
+.nyc_output
+dist
+build
+
+# TypeScript
+*.tsbuildinfo

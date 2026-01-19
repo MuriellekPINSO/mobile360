@@ -1,0 +1,11 @@
+{
+  "name": "eslint-config-panorama",
+  "extends": [
+    "universe/native",
+    "universe/web"
+  ],
+  "rules": {
+    "react-hooks/exhaustive-deps": "warn",
+    "no-console": "off"
+  }
+}
